@@ -1,0 +1,55 @@
+──(radiel㉿20251303)-[~]
+└─$ sudo adduser gabriel                                 
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for gabriel
+Enter the new value, or press ENTER for the default
+        Full Name []: 
+        Room Number []: 
+        Work Phone []: 
+        Home Phone []: 
+        Other []: 
+Is the information correct? [Y/n] Y
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo usermod -aG sudo gabriel
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ groups gabriel
+gabriel : gabriel sudo users
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo addgroup itla           
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo adduser adrian  
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for adrian
+Enter the new value, or press ENTER for the default
+        Full Name []: 
+        Room Number []: 
+        Work Phone []: 
+        Home Phone []: 
+        Other []: 
+Is the information correct? [Y/n] Y
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ groups adrian 
+adrian : adrian users
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo usermod -aG itla adrian 
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ groups adrian
+adrian : adrian users itla
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo deluser adrian                                  
+                                                                             
+┌──(radiel㉿20251303)-[~]
+└─$ sudo delgroup itla 
+                        
