@@ -1,0 +1,62 @@
+┌──(radiel㉿20251303)-[~]
+└─$ cd Desktop
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ mkdir materia 
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ mkdir materia2
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cd materia 
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia]
+└─$ vi estudiante.txt
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia]
+└─$ cd ..      
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cd materia2 
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ cp materia/estudiante.txt materia2/
+cp: cannot stat 'materia/estudiante.txt': No such file or directory
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ cd ..                              
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cd materia    
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia]
+└─$ cp materia/estudiante.txt materia2/
+cp: cannot stat 'materia/estudiante.txt': No such file or directory
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia]
+└─$ cd ..                              
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cp materia/estudiante.txt materia2/
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cd materia2                        
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ cd ..      
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ rm -r materia
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop]
+└─$ cd materia2
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ chmod 770 estudiante.txt
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ ls -ld estudiante.txt
+-rwxrwx--- 1 radiel radiel 23 Oct  2 21:08 estudiante.txt
+                                                                             
+┌──(radiel㉿20251303)-[~/Desktop/materia2]
+└─$ 
